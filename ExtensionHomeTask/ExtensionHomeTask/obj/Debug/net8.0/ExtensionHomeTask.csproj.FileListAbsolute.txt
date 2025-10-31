@@ -1,0 +1,28 @@
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.exe
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.deps.json
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.runtimeconfig.json
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.pdb
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.AssemblyInfoInputs.cache
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.AssemblyInfo.cs
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.csproj.CoreCompileInputs.cache
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\refint\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.pdb
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.genruntimeconfig.cache
+C:\Users\vivex\Desktop\ClassLibraryHomeTask\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ref\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.exe
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.deps.json
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.runtimeconfig.json
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\bin\Debug\net8.0\ExtensionHomeTask.pdb
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.AssemblyInfoInputs.cache
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.AssemblyInfo.cs
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.csproj.CoreCompileInputs.cache
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\refint\ExtensionHomeTask.dll
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.pdb
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ExtensionHomeTask.genruntimeconfig.cache
+C:\Users\vivex\Desktop\String build Home Task\ExtensionHomeTask\ExtensionHomeTask\obj\Debug\net8.0\ref\ExtensionHomeTask.dll
